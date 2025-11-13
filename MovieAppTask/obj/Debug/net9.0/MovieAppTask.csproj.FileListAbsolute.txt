@@ -1,0 +1,14 @@
+C:\Users\Elcin\Downloads\MovieAppTask\bin\Debug\net9.0\MovieAppTask.exe
+C:\Users\Elcin\Downloads\MovieAppTask\bin\Debug\net9.0\MovieAppTask.deps.json
+C:\Users\Elcin\Downloads\MovieAppTask\bin\Debug\net9.0\MovieAppTask.runtimeconfig.json
+C:\Users\Elcin\Downloads\MovieAppTask\bin\Debug\net9.0\MovieAppTask.dll
+C:\Users\Elcin\Downloads\MovieAppTask\bin\Debug\net9.0\MovieAppTask.pdb
+C:\Users\Elcin\Downloads\MovieAppTask\obj\Debug\net9.0\MovieAppTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elcin\Downloads\MovieAppTask\obj\Debug\net9.0\MovieAppTask.AssemblyInfoInputs.cache
+C:\Users\Elcin\Downloads\MovieAppTask\obj\Debug\net9.0\MovieAppTask.AssemblyInfo.cs
+C:\Users\Elcin\Downloads\MovieAppTask\obj\Debug\net9.0\MovieAppTask.csproj.CoreCompileInputs.cache
+C:\Users\Elcin\Downloads\MovieAppTask\obj\Debug\net9.0\MovieAppTask.dll
+C:\Users\Elcin\Downloads\MovieAppTask\obj\Debug\net9.0\refint\MovieAppTask.dll
+C:\Users\Elcin\Downloads\MovieAppTask\obj\Debug\net9.0\MovieAppTask.pdb
+C:\Users\Elcin\Downloads\MovieAppTask\obj\Debug\net9.0\MovieAppTask.genruntimeconfig.cache
+C:\Users\Elcin\Downloads\MovieAppTask\obj\Debug\net9.0\ref\MovieAppTask.dll

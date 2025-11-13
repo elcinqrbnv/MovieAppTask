@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|c:\\users\\elcin\\downloads\\movieapptask\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|solutionrelative:models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|c:\\users\\elcin\\downloads\\movieapptask\\data\\movie.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|solutionrelative:data\\movie.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|c:\\users\\elcin\\downloads\\movieapptask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|c:\\users\\elcin\\downloads\\movieapptask\\services\\moviemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|solutionrelative:services\\moviemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|c:\\users\\elcin\\downloads\\movieapptask\\movieapptask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|solutionrelative:movieapptask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|c:\\users\\elcin\\downloads\\movieapptask\\interfaces\\iplayable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|solutionrelative:interfaces\\iplayable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|c:\\users\\elcin\\downloads\\movieapptask\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|solutionrelative:models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|c:\\users\\elcin\\downloads\\movieapptask\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B29A3B5-309E-4EF0-BC98-9E334BB4C013}|MovieAppTask.csproj|solutionrelative:models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwBAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:01:57.576Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "Models\\Genre.cs",
+              "ToolTip": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Models\\Genre.cs",
+              "RelativeToolTip": "Models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:10:56.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Models\\Movie.cs",
+              "RelativeToolTip": "Models\\Movie.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:10:44.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPlayable.cs",
+              "DocumentMoniker": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Interfaces\\IPlayable.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPlayable.cs",
+              "ToolTip": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Interfaces\\IPlayable.cs",
+              "RelativeToolTip": "Interfaces\\IPlayable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T10:33:56.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "movie.json",
+              "DocumentMoniker": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Data\\movie.json",
+              "RelativeDocumentMoniker": "Data\\movie.json",
+              "ToolTip": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Data\\movie.json",
+              "RelativeToolTip": "Data\\movie.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-12T08:16:12.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MovieManager.cs",
+              "DocumentMoniker": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Services\\MovieManager.cs",
+              "RelativeDocumentMoniker": "Services\\MovieManager.cs",
+              "ToolTip": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Services\\MovieManager.cs",
+              "RelativeToolTip": "Services\\MovieManager.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwCwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:14:25.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MovieAppTask.csproj",
+              "DocumentMoniker": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\MovieAppTask.csproj",
+              "RelativeDocumentMoniker": "MovieAppTask.csproj",
+              "ToolTip": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\MovieAppTask.csproj",
+              "RelativeToolTip": "MovieAppTask.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-12T08:11:11.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Media.cs",
+              "DocumentMoniker": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Models\\Media.cs",
+              "RelativeDocumentMoniker": "Models\\Media.cs",
+              "ToolTip": "C:\\Users\\Elcin\\Downloads\\MovieAppTask\\Models\\Media.cs",
+              "RelativeToolTip": "Models\\Media.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T08:10:06.316Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
